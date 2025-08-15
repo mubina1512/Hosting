@@ -1,0 +1,68 @@
+h1{
+    background-color: rgb(234, 213, 253);
+    border: 2px solid red;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.qizil{
+    color: red;
+    font-style: italic;
+}
+
+h2{
+    color: green;
+}
+
+h3{
+    background-color: yellow;
+    text-align: center;
+    border-radius: 2px;
+}
+
+.div1{
+    text-align: center;
+}
+
+.div2{
+    text-align: center;
+    background-color: black;
+    border-radius: 8px;
+}
+
+h4{
+    color: green;
+}
+
+.chegara{
+    border: 1px solid gray;
+    width: 1000px;
+    height: 40px;
+}
+
+.uzun{
+    width: 350px;
+    height: auto;
+    font-size: 20px;
+   background-color: rgb(52, 78, 104);
+}
+
+.yashil{
+    background-color: green;
+    color: white;
+}
+
+.red{
+    background-color: red;
+    color: white;
+}
+
+.kok{
+   background-color: blue;
+   color: white;
+}
+
+.qora{
+    background-color: black;
+    color: white;
+}
